@@ -36,6 +36,15 @@ Ref: https://keepachangelog.com/en/1.0.0/
 
 # Changelog
 
+## [v0.50.14-haqq](https://github.com/haqq-network/cosmos-sdk/releases/tag/v0.50.9-haqq) - 2025-10-08
+
+### Improvements
+
+* (baseapp) Add a getter function for the `StreamManager` (required for VersionDB wiring).
+* (cache-store) Add a deep copy method for the store.
+* (cli-flags) Change `DefaultGasAdjustment` flag type from `const` to `var`.
+
+
 ## [v0.50.14](https://github.com/cosmos/cosmos-sdk/releases/tag/v0.50.14) - 2025-07-08
 
 ### Bug Fixes
