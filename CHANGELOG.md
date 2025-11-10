@@ -36,6 +36,12 @@ Ref: https://keepachangelog.com/en/1.0.0/
 
 # Changelog
 
+## [v0.53.4-haqq](https://github.com/haqq-network/cosmos-sdk/releases/tag/v0.53.4-haqq) - 2025-11-10
+
+### Improvements
+
+* (cache-store) Add a deep copy method for the store.
+
 ## [v0.53.4](https://github.com/cosmos/cosmos-sdk/releases/tag/v0.53.3) - 2025-07-25
 
 This patch update also includes minor dependency bumps.
